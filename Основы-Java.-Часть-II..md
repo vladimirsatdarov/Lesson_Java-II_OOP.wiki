@@ -538,4 +538,4 @@ public interface ICard {
 ```
 
 Подключение:
-`public class MasterCard extends Card implements ICard {`# # 
+`public class MasterCard extends Card implements ICard {`
