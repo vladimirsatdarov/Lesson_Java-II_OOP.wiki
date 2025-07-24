@@ -317,7 +317,7 @@ int[][][] threeArray = new int[][][] {	// трёхмерный массив
 };
 ```
 
-## Циклы
+### Циклы
 
 ```
 System.out.println(lecturesArray)	// выдаст hash
